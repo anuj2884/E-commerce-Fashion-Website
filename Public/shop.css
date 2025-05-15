@@ -4,7 +4,7 @@
 
 
 :root {
-    --maincolor: #c4c9cd; /* Define your main color here */
+    --maincolor: #c4c9cd; 
 }
 
 /* header */
@@ -81,10 +81,10 @@ img#logo{
     right: 2rem;
     left: 100%;
     background: white;
-    max-height: 500px; /* Set a max height for the cart */
+    max-height: 500px; 
     overflow-y: auto; 
-    transition: left 0.3s ease-in-out; /* Smooth animation */
-    z-index: 1000; /* Bring it above other elements */
+    transition: left 0.3s ease-in-out; 
+    z-index: 1000; 
 
     
 
@@ -150,7 +150,7 @@ img#logo{
 #countdown {
     font-size: 2rem;
     color: white;
-    background-color: rgba(0, 0, 0, 0.5); /* Optional for better visibility */
+    background-color: rgba(0, 0, 0, 0.5); 
     padding: 10px;
     border-radius: 5px;
     margin-top: 10px;
@@ -207,7 +207,6 @@ img#logo{
 
 }
 #prodetails .single-pro-details h2{
-    /* padding: 400px 0 20px 0; */
     font-size: 26px;  
 }
 #prodetails .single-pro-details select{
@@ -399,3 +398,105 @@ footer{
         background-color: yellow;
     }
 }
+
+.user-avatar {
+    height: 40px;
+    width: 40px;
+    background-color: rgb(175, 167, 156);
+    border-radius: 50%;
+    color: yellow;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    float: right;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.user-avatar:hover {
+    background-color: #63605d; 
+    transform: scale(1.05);
+}
+
+/* cart */
+#shopping-cart {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    width: 300px;
+    max-height: 80vh;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    padding: 20px;
+    z-index: 999;
+    display: none;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  #shopping-cart.active {
+    display: block;
+  }
+  
+  .cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .cart-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .cart-item div {
+    flex: 1;
+  }
+  
+  .cart-item p {
+    font-size: 14px;
+    margin: 0 0 5px;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .cart-item span {
+    font-size: 13px;
+    color: #888;
+    margin-right: 10px;
+  }
+  
+  .cart-item button {
+    background-color: #ff4d4f;
+    color: white;
+    padding: 5px 10px;
+    font-size: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .cart-item button:hover {
+    background-color: #d9363e;
+  }
+  
+  .cart-total {
+    text-align: right;
+    font-weight: bold;
+    font-size: 16px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+  }
+  
